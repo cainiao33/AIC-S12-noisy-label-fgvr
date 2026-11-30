@@ -1,4 +1,4 @@
-# S12 · 星之海 — 噪声标签下的细粒度图像识别（基于 CLIP）
+# 噪声标签下的细粒度图像识别（基于 CLIP）
 
 <p align="center">
   <a href="README.md"><img src="https://img.shields.io/badge/切换语言-简体中文-red?style=for-the-badge" alt="简体中文"></a>

@@ -1,4 +1,4 @@
-# S12 · Xingzhihai — Fine-grained Image Recognition with Noisy Labels (based on CLIP)
+# Fine-grained Image Recognition with Noisy Labels (based on CLIP)
 
 <p align="center">
   <a href="README.md"><img src="https://img.shields.io/badge/切换语言-简体中文-red?style=for-the-badge" alt="简体中文"></a>
