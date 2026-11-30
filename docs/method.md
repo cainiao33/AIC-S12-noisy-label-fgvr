@@ -5,6 +5,7 @@
 ## 1. 赛题与评测
 
 - 任务:500 类(编号 `0000`..`0499`)细粒度图像分类,评测 top-1 accuracy。
+- 赛题与规则:<https://www.aicomp.cn/tracks/tracks-1/3714.html>(章程:<https://www.aicomp.cn/bylaws>;官方文件存档见 [official/](official/))
 - 数据:训练 90,197 张(**标签含噪声**),测试 49,857 张;特征维度 512。
 - 约束:骨干网络限定 CLIP ViT-B/32;部分测试图像存在压缩/分辨率退化。
 

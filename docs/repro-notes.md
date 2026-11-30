@@ -26,6 +26,8 @@
    依规则不再分发,改由使用者自备 + 脚本重建(见 data/README.md)。
 4. `data/class_names.json` 行尾由 CRLF 规范化为 LF(内容逐字节一致,
    `scripts/make_class_names.py` 可完整再生)。
+5. 主办方的赛题说明与半决赛提交要求两份 PDF 以 `docs/official/` 归档
+   (ASCII 文件名;版权归主办方,非商业复现参考,官方在线版本见 README 链接)。
 
 ## 已知问题(复现前必读)
 

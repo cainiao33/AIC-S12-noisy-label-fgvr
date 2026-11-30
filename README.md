@@ -13,7 +13,11 @@ CLIP ViT-B/32 视觉塔 448px 全量微调,以 **co-teaching 双网互选样本*
 
 ## 赛题
 
-500 类细粒度图像分类,训练 90,197 张(**标签含噪声**),测试 49,857 张(部分存在压缩/分辨率退化),骨干限定 CLIP ViT-B/32,评测 top-1 accuracy。赛题与规则见[官网](https://www.aicomp.cn/tracks/tracks-1/3714.html)。
+500 类细粒度图像分类,训练 90,197 张(**标签含噪声**),测试 49,857 张(部分存在压缩/分辨率退化),骨干限定 CLIP ViT-B/32,评测 top-1 accuracy。
+
+- **赛题页(规则原文)**:<https://www.aicomp.cn/tracks/tracks-1/3714.html>
+- **大赛章程**:<https://www.aicomp.cn/bylaws>
+- **官方文件存档**(版权归主办方,非商业复现参考):[docs/official/](docs/official/) —— 赛题说明《面向噪声标签数据的细粒度图像识别鲁棒微调》与《附件2:AIC算法挑战赛道半决赛作品提交要求》
 
 ## 方法一览
 
@@ -49,7 +53,8 @@ CLIP ViT-B/32 视觉塔 448px 全量微调,以 **co-teaching 双网互选样本*
 ├── data/                       # 使用者自备赛事数据(见 data/README.md)
 ├── docs/
 │   ├── method.md               # 完整技术方法
-│   └── repro-notes.md          # 复现说明与已知问题
+│   ├── repro-notes.md          # 复现说明与已知问题
+│   └── official/               # 主办方官方文件存档(版权归主办方)
 ├── scripts/
 │   ├── make_class_names.py     # 重新生成类别编号表
 │   └── make_head_init.py       # 重建分类头初始化

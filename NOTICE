@@ -27,3 +27,11 @@ NOTICE / 资产与许可说明
      半决赛平台报告分 77.13953114964676(本仓库权重对应平台提交,可复算),
      最终获全国总决赛二等奖。
    - 依赛事章程,作品知识产权归参赛团队所有。
+
+5. 主办方官方文件(docs/official/,归档)
+   - AIC-S12-problem-statement.pdf:《面向噪声标签数据的细粒度图像识别鲁棒微调》
+   - AIC-S12-semifinal-submission-requirements.pdf:《附件2:AIC算法挑战赛道
+     半决赛作品提交要求》
+   - 版权归大赛主办方所有,此处仅作非商业复现参考归档;官方在线版本见
+     https://www.aicomp.cn/tracks/tracks-1/3714.html 与 https://www.aicomp.cn/bylaws ;
+     如主办方对转载提出异议将移除并以官方链接替代。
