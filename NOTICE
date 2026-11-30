@@ -1,0 +1,29 @@
+NOTICE / 资产与许可说明
+========================
+
+1. OpenAI CLIP(第三方代码,未修改副本)
+   - 路径: code/third_party/CLIP/
+   - 来源: https://github.com/openai/CLIP (commit d05afc4)
+   - 许可: MIT License, Copyright (c) 2021 OpenAI(原件保留于该目录 LICENSE)
+
+2. 预训练权重
+   - weights/clip_pretrained.pt 不随本仓库分发:它与 OpenAI 官方发布的
+     ViT-B-32.pt 逐字节一致(sha256 40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af),
+     请自行下载并以上述哈希校验。
+   - weights/s12_final.pt 为本团队在赛题官方训练集上对 CLIP ViT-B/32
+     视觉塔微调所得(含本团队训练的分类头),通过 GitHub Release 分发。
+
+3. 赛事数据及其派生文件
+   - 依赛题规则「赛事数据仅限用于本次比赛,严禁泄露、传播或用于与赛事
+     无关的用途」,以下文件不在本仓库分发:训练图像、data/train_paths.txt、
+     data/train_labels.npy、data/head_init.npz 的直接发布物。
+   - data/head_init.npz 可由 scripts/ 下的生成脚本在自备数据上重建;
+     data/class_names.json 仅为类别编号表("0000".."0499"),
+     可由 scripts/make_class_names.py 重新生成。
+   - 使用者自行获取数据并遵守主办方条款,与本项目作者无关。
+
+4. 成绩与归属
+   - 本作品为第八届全球校园人工智能算法精英大赛算法挑战赛道 S12 参赛作品,
+     半决赛平台报告分 77.13953114964676(本仓库权重对应平台提交,可复算),
+     最终获全国总决赛二等奖。
+   - 依赛事章程,作品知识产权归参赛团队所有。

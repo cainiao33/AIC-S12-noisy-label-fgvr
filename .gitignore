@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# 训练/推理输出
+outputs/
+submission/
+
+# 大文件:预训练权重不入 git(GitHub 单文件 100MB 硬限)
+# s12_final.pt 通过 GitHub Release 分发,clip_pretrained.pt 请自行下载
+*.pt
+
+# 赛事数据及其派生文件(规则禁止再分发,使用者自备放入 data/)
+data/*.npy
+data/*.npz
+data/train_paths.txt
+data/head_init.npz
+
+# 系统
+.DS_Store
+Thumbs.db
